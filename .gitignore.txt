@@ -1,0 +1,4 @@
+*.class
+
+balances.txt
+users.txt
